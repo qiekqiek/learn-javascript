@@ -1,6 +1,3 @@
-let age = 15;
-if (age >= 18){
-    console.log("恭喜你成年了");
-} else {
-    console.log("你未成年,不准进");
+for (let i= 0; i < 5; i++) {
+    console.log("这是第"+i+"次循环")
 }
