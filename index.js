@@ -1,5 +1,6 @@
-let myName = "Qiek";
-let myAge = 29;
-myAge = 30;
-console.log("我是 " + myName);
-console.log("我今年 " + myAge + " 岁");
+let age = 15;
+if (age >= 18){
+    console.log("恭喜你成年了");
+} else {
+    console.log("你未成年,不准进");
+}
